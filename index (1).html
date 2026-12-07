@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>For My Bimba ❤️</title>
+<meta name="theme-color" content="#07060b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300;1,500&family=Manrope:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+<div id="loader"><span>Bimba</span></div>
+<div id="aurora" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<canvas id="sky" aria-hidden="true"></canvas>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="glow"></div><div id="cursor"></div>
+<div id="progress"></div><div id="curtain"></div><div id="bar1" class="bar"></div><div id="bar2" class="bar"></div><div id="grain"></div>
+
+<!-- LANDING -->
+<header id="hero">
+  <h1>For My Bimba ❤️</h1>
+  <p>200 days with the most beautiful person I've ever met.</p>
+  <button id="start" class="btn">Start</button>
+</header>
+
+<!-- MODAL MUSICA -->
+<div id="modal" hidden>
+  <div class="glass">
+    <p>This website contains our special song.</p>
+    <small>Logico — Cesare Cremonini</small>
+    <button id="play" class="btn">Play Music</button>
+    <button id="skip" class="ghost">Continue without music</button>
+  </div>
+</div>
+
+<!-- 🎵 FILE MUSICA: metti la canzone in logico.mp3 (oppure cambia il nome qui sotto) -->
+<audio id="audio" src="logico.mp3" loop preload="none"></audio>
+<button id="mute" class="glass" aria-label="Music on/off" hidden>♪</button>
+
+<main id="main" hidden>
+  <!-- COUNTDOWN -->
+  <section id="count">
+    <p class="kicker">Our 200th day begins in</p>
+    <div id="clock">
+      <div><b id="d">00</b><span>Days</span></div><div><b id="h">00</b><span>Hours</span></div>
+      <div><b id="m">00</b><span>Minutes</span></div><div><b id="s">00</b><span>Seconds</span></div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <h2>Our moments</h2>
+    <!-- 📷 FOTO: sostituisci i file in  (foto1 ... foto8, video.mp4) oppure cambia i src. Se il file manca, appare un segnaposto. -->
+    <div class="masonry">
+      <figure data-speed="0.04"><img loading="lazy" src="foto1.jpg" alt="Noi due, foto 1" style="aspect-ratio:3/4"></figure>
+      <figure data-speed="-0.03"><img loading="lazy" src="foto2.jpg" alt="Noi due, foto 2" style="aspect-ratio:1/1"></figure>
+      <figure data-speed="0.05"><img loading="lazy" src="foto3.jpg" alt="Noi due, foto 3" style="aspect-ratio:4/5"></figure>
+      <figure data-speed="-0.04"><img loading="lazy" src="foto4.jpg" alt="Noi due, foto 4" style="aspect-ratio:4/3"></figure>
+      <figure data-speed="0.03"><img loading="lazy" src="foto5.jpg" alt="Noi due, foto 5" style="aspect-ratio:3/4"></figure>
+      <figure data-speed="-0.05"><img loading="lazy" src="foto6.jpg" alt="Noi due, foto 6" style="aspect-ratio:1/1"></figure>
+      <figure data-speed="0.04"><img loading="lazy" src="foto7.png" alt="Noi due, foto 7" style="aspect-ratio:4/5"></figure>
+      <figure data-speed="-0.03"><img loading="lazy" src="foto8.jpg" alt="Noi due, foto 8" style="aspect-ratio:3/4"></figure>
+      <figure data-speed="0.05"><video src="video.mp4" muted loop playsinline preload="metadata" aria-label="Un nostro video"></video></figure>
+    </div>
+  </section>
+  <div id="lightbox" hidden><img alt=""></div>
+
+  <!-- STORIA: testo che si illumina mentre scorri + numeri animati -->
+  <section id="story">
+    <p id="manifesto">Non servono grandi cose. Basta un lettino in piscina, il tuo sorriso, e tutto il resto smette di fare rumore.</p>
+    <div class="stats"><div><b data-n="200">0</b><span>giorni insieme</span></div><div><b data-n="4800">0</b><span>ore</span></div><div><b data-n="288000">0</b><span>minuti</span></div><div><b data-n="1">0</b><span>una sola Bimba</span></div></div>
+  </section>
+
+  <!-- LETTERA -->
+  <section id="letter"><article class="glass" id="paper"></article></section>
+
+  <!-- FINALE -->
+  <section id="end"><button id="last" class="btn">One last thing...</button></section>
+  <footer>Made with love · Asia &amp; me · ❤️</footer>
+</main>
+
+<div id="finale" hidden>
+  <div id="heart">❤</div>
+  <p id="f1">I love you more than words can explain.</p>
+  <p id="f2">Happy 200 Days, Bimba ❤️</p>
+</div>
+<!-- GSAP (open source, da cdnjs) -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
